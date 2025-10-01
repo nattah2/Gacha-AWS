@@ -1,0 +1,3 @@
+#+title: CI/CD
+
+CI/CD is a "iterative process helps reduce the chance that you develop new code based on buggy or failed previous versions".

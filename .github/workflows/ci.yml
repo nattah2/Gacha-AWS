@@ -1,0 +1,20 @@
+name: Continuous Integration / Continuous Deployment
+on:
+  workflow_dispatch:
+    inputs:
+      name:
+        description: "Description"
+        city:
+          description: "Favorite City"
+          required: true
+          default: "Houston"
+          options:
+            - "New York"
+            - "Los Angeles"
+            - "Chicago"
+        required: True
+        jobs:
+          greet:
+            name: "Greetings, program!"
+            runs-on:
+              - ubuntu-latest

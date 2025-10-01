@@ -1,0 +1,12 @@
+#+title: Project
+
+So, before we're actually write any code, we need to establish a couple of foundational steps that will help produce maintainable code. The first of these would normally be to define a project's scope, project management frameworks (e.g. agile), and other administrative stuff - but this is a solo project, and so we'll skip all that nonsense.
+
+Now, we'll /actually/ start . The real first step is to establish the environment. CI/CD pipeline.
+
+Genuine question: Why can't servants resolve singularities by themselves? We've seen them operate independently from a master, e.g. Summer 8, so it stands to reason they could make decisions themselves. Surely not /every/ singularity needs Guda to step in, right?
+
+* Developer Log 1.0
+The breadth of knowledge that you need in order to do anything at all is pretty overwhelming. Listen, at this point, I'm not really looking to spend my entire life mastering . CI
+
+* TODO Port Over To Docker
