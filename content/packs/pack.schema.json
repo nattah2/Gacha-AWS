@@ -1,0 +1,71 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Game Pack Manifest",
+  "description": "Schema for validating game pack manifests with asset references",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Unique identifier for the pack (e.g., 'base-content', 'winter-event')",
+      "minLength": 1,
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "name": {
+      "type": "string",
+      "description": "Human-readable pack name",
+      "minLength": 1
+    },
+    "version": {
+      "type": "string",
+      "description": "Pack version using semantic versioning",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "description": {
+      "type": "string",
+      "description": "Description of what this pack contains"
+    },
+    "gameVersion": {
+      "type": "string",
+      "description": "Compatible game version",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "dependencies": {
+      "type": "array",
+      "description": "List of pack IDs that this pack requires",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9-]+$"
+      },
+      "default": []
+    },
+    "assets": {
+      "type": "array",
+      "description": "List of assets in this pack",
+      "items": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string",
+            "description": "Relative path within the assets folder",
+            "minLength": 1
+          },
+          "hash": {
+            "type": "string",
+            "description": "SHA-1 hash of the asset for integrity verification",
+            "pattern": "^[a-f0-9]{40}$"
+          },
+          "size": {
+            "type": "integer",
+            "description": "Size of the asset in bytes",
+            "minimum": 0
+          }
+        },
+        "required": ["path", "hash", "size"],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    }
+  },
+  "required": ["id", "name", "version", "assets"],
+  "additionalProperties": false
+}

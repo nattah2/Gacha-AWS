@@ -1,0 +1,21 @@
+#curl -L https://nixos.org/nix/install | sh -s -- --daemon+title: Main
+
+* To Run
+From the ~/app/~ directory:
+#+begin_src 
+uvicorn main:app --reload --port 8089
+#+end_src
+
+* Alembic Migrations Guide
+First, generate a migration script.
+#+begin_src bash
+alembic revision --autogenerate -m "Description of changes"
+#+end_src
+
+The build script, Python.
+
+#+begin_src bash
+alembic upgrade head
+#+end_src
+
+

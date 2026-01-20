@@ -1,3 +1,10 @@
 #+title: CI/CD
 
 CI/CD is a "iterative process helps reduce the chance that you develop new code based on buggy or failed previous versions".
+
+* Github Actions
+** TODO [[../.github/workflows/ci.yml]]
+Yeah, this one is empty right now. Whoops.
+What it probably should do: auto-deploy to AWS, and run .
+** TODO [[../.github/workflows/auto-tag.yml]]
+This one should be used

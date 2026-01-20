@@ -1,0 +1,14 @@
+{
+    "pexels-diana-nguyen-2046174056-29531041.jpg": {
+        "name": "pexels-diana-nguyen-2046174056-29531041.jpg",
+        "path": "{ROOT}/assets/images/pexels-diana-nguyen-2046174056-29531041.jpg",
+        "size": 4045804,
+        "hash": "2dda2058800423d01c83a49e2b9a0588e223e37f"
+    },
+    "sandbreaker-379630.mp3": {
+        "name": "sandbreaker-379630.mp3",
+        "path": "{ROOT}/assets/audio/music/sandbreaker-379630.mp3",
+        "size": 4080953,
+        "hash": "8e139c10952c94002ad1fde0e26222ea4bc9c383"
+    }
+}

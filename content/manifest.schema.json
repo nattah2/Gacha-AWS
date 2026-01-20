@@ -1,0 +1,10 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "id" : "base-content",
+    "assets" : [
+        "2dda2058800423d01c83a49e2b9a0588e223e37f",
+        "8e139c10952c94002ad1fde0e26222ea4bc9c383"
+    ]
+}
+
+}

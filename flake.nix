@@ -1,24 +1,46 @@
 {
-  description = "My Python Flake Shells";
+  description = "Gacha game backend - FastAPI + SQLModel";
 
-  inputs = { nixpkgs.url = "nixpkgs/nixos-22.11"; };
+  inputs = {
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";  # Latest packages
+    flake-utils.url = "github:numtide/flake-utils";
+  };
 
-  outputs = { self, nixpkgs, ... }@inputs:
-    let
-      system = "x86_64-linux";
-      pkgs = import nixpkgs { inherit system; };
-    in {
-      devShells.x86_64-linux.default = pkgs.mkShell {
-        nativeBuildInputs = let
-          devpython = pkgs.python3.withPackages (ps: with ps; [ virtualenv pip setuptools wheel ]);
-        in [ devpython ];
+  outputs = { self, nixpkgs, flake-utils }:
+    flake-utils.lib.eachDefaultSystem (system:
+      let
+        pkgs = nixpkgs.legacyPackages.${system};
 
-        shellHook = ''
-          # Activate virtual environment if it exists
-          if [ -d ./.venv ]; then
-            source ./.venv/bin/activate
-          fi
-        '';
-      };
-    };
+        pythonEnv = pkgs.python3.withPackages (ps: with ps; [
+          fastapi
+          uvicorn
+          sqlmodel
+          alembic
+          psycopg2      # PostgreSQL driver
+          python-dotenv # For .env files
+          pyjwt
+          passlib
+          bcrypt
+          pydantic
+          email-validator
+          pwdlib
+          pytest
+        ]);
+      in
+      {
+        devShells.default = pkgs.mkShell {
+          packages = [
+            pythonEnv
+            pkgs.postgresql  # For psql client and local server tools
+            pkgs.docker-compose  
+          ];
+
+          shellHook = ''
+            echo "Python dev shell ready"
+            echo "FastAPI, SQLModel, Uvicorn, Alembic available globally"
+            echo "Run: uvicorn main:app --reload"
+            echo "PostgreSQL client: psql"
+          '';
+        };
+      });
 }

@@ -1,0 +1,35 @@
+{
+  "id": "base-content",
+  "name": "Base Content Pack",
+  "version": "1.0.0",
+  "description": "Core game assets required for gameplay",
+  "gameVersion": "0.5.0",
+  "dependencies": [],
+  "assets": [
+    {
+      "path": "{ROOT}/textures/player.png",
+      "hash": "2dda2058800423d01c83a49e2b9a0588e223e37f",
+      "size": 41296
+    },
+    {
+      "path": "{ROOT}/textures/tiles/grass.png",
+      "hash": "a1b2c3d4e5f6789012345678901234567890abcd",
+      "size": 8192
+    },
+    {
+      "path": "{ROOT}/textures/tiles/stone.png",
+      "hash": "fedcba0987654321fedcba0987654321fedcba09",
+      "size": 8450
+    },
+    {
+      "path": "{ROOT}/sounds/footstep.wav",
+      "hash": "1234567890abcdef1234567890abcdef12345678",
+      "size": 156800
+    },
+    {
+      "path": "{ROOT}/data/config.json",
+      "hash": "abcdef1234567890abcdef1234567890abcdef12",
+      "size": 2048
+    }
+  ]
+}

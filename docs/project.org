@@ -4,9 +4,13 @@ So, before we're actually write any code, we need to establish a couple of found
 
 Now, we'll /actually/ start . The real first step is to establish the environment. CI/CD pipeline.
 
-Genuine question: Why can't servants resolve singularities by themselves? We've seen them operate independently from a master, e.g. Summer 8, so it stands to reason they could make decisions themselves. Surely not /every/ singularity needs Guda to step in, right?
+Genuine question: Why can't servants resolve singularities by themselves? We've seen them operate independently from a master, e.g. Summer 8, so it stands to reason they could make decisions themselves. Surely not /every/ singularity needs Guda to step in, right? That's why one of my headcanons is that one of the responsibilities of being a Servant at Chaldea is to aid in fixing minor calamities, and more recruits are actually helpful towards that end because these minor singularities are appearing at an increasing rate as well. So to me it explains (1) what servants are doing all day besides vague promises of "training", (2) why we need so many of them despite the fact that we mostly rely on Mash to begin with, and (3) why every character in Fujimaru Ritsuka Doesn't Get it is always walking in a hall (because there's actually something they need to be doing).  
+
+Gilgamesh, King Hasan, and are storybreakers who are /good/ to have around but wildly impractical to actually use on a mission most of the time for one reason or another. 
+
+Wasn't "I can't handle Tiamat" but he was trying to protect the city. That's why he gave his arsenal to the Babylonians; sure, 
+
+They just don't have good synergy with Guda, I suppose.
 
 * Developer Log 1.0
 The breadth of knowledge that you need in order to do anything at all is pretty overwhelming. Listen, at this point, I'm not really looking to spend my entire life mastering . CI
-
-* TODO Port Over To Docker

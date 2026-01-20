@@ -1,0 +1,23 @@
+{
+    "id": "example-two",
+    "name": "Example Two",
+    "description": "Filler Description",
+    "gameVersion": "0.0.1",
+    "assets": [
+        {
+            "path": "../content/assets/audio/music/sandbreaker-379630.mp3",
+            "hash": "8e139c10952c94002ad1fde0e26222ea4bc9c383",
+            "size": 4080953
+        },
+        {
+            "path": "../content/assets/images/pexels-diana-nguyen-2046174056-29531041.jpg",
+            "hash": "2dda2058800423d01c83a49e2b9a0588e223e37f",
+            "size": 4045804
+        },
+        {
+            "path": "../content/assets/images/f79d242e744c5d31e1dbad4486309734.png",
+            "hash": "c28d9c298f472526832e48afb5c19a79b4863562",
+            "size": 703443
+        }
+    ]
+}

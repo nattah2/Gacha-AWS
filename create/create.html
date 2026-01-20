@@ -1,0 +1,43 @@
+<!doctype html>
+<html class="no-js" lang="">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="x-ua-compatible" content="ie=edge">
+        <title>Untitled</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+        <!-- Place favicon.ico in the root directory -->
+
+    </head>
+    <body>
+        <h1>Create Account</h1>
+        <form>
+            <label for="username">username</label><br>
+            <input type="text" id="username" name="username"><br>
+            <label for="email">email</label><br>
+            <input type="text" id="email" name="email"><br>
+            <label for="password">password</label><br>
+            <input type="text" id="password" name="password"><br>
+            <input type="submit" value="Submit">
+        </form>
+
+        <script>
+        document.getElementById('signup-form').onsubmit = async (e) => {
+        e.preventDefault();
+        const formData = new FormData(e.target);
+        const response = await fetch('http://127.0.0.1:8000/create/account', {
+            method: 'POST',
+            headers: {'Content-Type': 'application/json'},
+            body: JSON.stringify(Object.fromEntries(formData))
+        });
+        const data = await response.json();
+        console.log('Account created:', data);
+        };
+        </script>
+
+
+        
+    </body>
+</html>

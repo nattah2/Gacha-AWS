@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Install Nix
+        uses: cachix/install-nix-action@v27  # Popular, fast, enables flakes
+
+      - name: Run tests in Nix shell
+        run: |
+          nix develop --command ruff check .          # Linting (add ruff to flake)
+          nix develop --command black --check .       # Formatting
+          nix develop --command mypy .                # Type checking (add mypy)
+          nix develop --command pytest                # Your tests
+
+      # Optional: Cache Nix for faster runs
+      - name: Cachix cache (optional but speeds up)
+        uses: cachix/cachix-action@v15
+        with:
+          name: your-cachix-name  # Free tier available, or skip
